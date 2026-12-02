@@ -1,11 +1,23 @@
 .titulo {
   font-family: system-ui, -apple-system, sans-serif;
   font-size: 2rem;
-  color: #1e293b;
+  color: inherit;
   margin-bottom: 0.5rem;
 }
 
-.completada {
+body.oscuro {
+  background-color: #1e293b;
+  color: #e2e8f0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+li.completada span {
   text-decoration: line-through;
   opacity: 0.6;
 }
