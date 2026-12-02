@@ -9,3 +9,12 @@
   text-decoration: line-through;
   opacity: 0.6;
 }
+
+/* Reto 3: Tablón de notas */
+.aprobado {
+  color: #15803d;
+}
+
+.suspenso {
+  color: #b91c1c;
+}
