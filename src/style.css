@@ -21,3 +21,15 @@ li.completada span {
   text-decoration: line-through;
   opacity: 0.6;
 }
+
+/* Reto 2 DOM (II): mensaje de error del formulario */
+#error-form {
+  color: #b91c1c;
+  font-size: 0.9rem;
+  min-height: 1.2em;
+  margin: 0.25rem 0 0.75rem;
+}
+
+body.oscuro #error-form {
+  color: #fca5a5;
+}

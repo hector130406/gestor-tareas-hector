@@ -28,3 +28,8 @@ export function toggleTarea(tareas, id) {
 export function borrarTarea(tareas, id) {
   return tareas.filter((tarea) => tarea.id !== id);
 }
+
+// 5. Reto 3 DOM (II): borrar todas las completadas (inmutable con .filter())
+export function borrarCompletadas(tareas) {
+  return tareas.filter((tarea) => !tarea.completada);
+}

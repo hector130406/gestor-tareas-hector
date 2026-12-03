@@ -33,4 +33,8 @@ export function render() {
   const pendientes = contarPendientes(estado.tareas);
   const completadas = contarCompletadas(estado.tareas);
   resumen.textContent = `${completadas} completadas · ${pendientes} pendientes`;
+
+  // Reto 3 DOM (II): deshabilitar el botón si no hay ninguna completada
+  const btnLimpiar = document.querySelector("#btn-limpiar");
+  btnLimpiar.disabled = completadas === 0;
 }
